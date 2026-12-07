@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="Designer (4).png" alt="Banner" width="100%">
+  <img src="banner.png" alt="Banner" width="100%">
 </p>
 
 
